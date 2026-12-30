@@ -16,7 +16,7 @@ MHXXお守りスナイプツール + JoyConDroid Bluetooth HID コントロー�
   - sys-botbase/Homebrewが不要
   - 完全自動マクロ (マカ錬金スナイプ / 採掘スナイプ ループ実行)
   - カスタムJSONマクロ (BT HID経由)
-
+  
 ## 新規追加ファイル
 
 | ファイル | 説明 |
